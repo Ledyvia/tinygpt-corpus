@@ -1,0 +1,38 @@
+{
+  "BPE": {
+    "vocab_size": 80,
+    "n_tokens": 11504,
+    "final_loss": 1.53440260887146,
+    "loss_step0": 4.518245697021484,
+    "loss_step500": 2.4302072525024414,
+    "loss_step1000": 2.2946431636810303,
+    "loss_step1500": 1.4991525411605835,
+    "loss_final": 1.53440260887146,
+    "elapsed_sec": 21.02,
+    "generated": "machine learning rated laytika, ini neata yang baik besar dapat coforcement sebuatan tersembung dengan menjaan saraf telajari den"
+  },
+  "Unigram": {
+    "vocab_size": 80,
+    "n_tokens": 11809,
+    "final_loss": 1.6604745388031006,
+    "loss_step0": 4.438867568969727,
+    "loss_step500": 2.5467796325683594,
+    "loss_step1000": 1.9764714241027832,
+    "loss_step1500": 1.8680444955825806,
+    "loss_final": 1.6604745388031006,
+    "elapsed_sec": 21.08,
+    "generated": "machine learning dataunil dengan memiliki konekata. Pisasi weiksi berbampuan mencegah apa seluruent sehama melalukan outp"
+  },
+  "CharLevel": {
+    "vocab_size": 61,
+    "n_tokens": 15772,
+    "final_loss": 1.3980686664581299,
+    "loss_step0": 4.352948188781738,
+    "loss_step500": 1.8923876285552979,
+    "loss_step1000": 1.6509593725204468,
+    "loss_step1500": 1.870208501815796,
+    "loss_final": 1.3980686664581299,
+    "elapsed_sec": 20.72,
+    "generated": "machine learning adalah penaraf dari AI watyan aAI laypisan yang yang dari Worpa terdaksi urutan telutung melipel Loory menggunya, data.\n\nAI attrantungan outputlkat.\n Gencagai perobeda melapelatih eterpentio yang den"
+  }
+}

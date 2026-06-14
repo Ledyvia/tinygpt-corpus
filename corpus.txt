@@ -1,0 +1,85 @@
+Kecerdasan buatan adalah cabang ilmu komputer yang berfokus pada pembuatan sistem yang mampu melakukan tugas-tugas yang biasanya memerlukan kecerdasan manusia. Bidang ini mencakup berbagai teknik dan pendekatan untuk memungkinkan mesin berpikir, belajar, dan mengambil keputusan secara mandiri.
+
+Machine learning adalah subfield dari kecerdasan buatan yang memungkinkan komputer untuk belajar dari data tanpa diprogram secara eksplisit. Algoritma machine learning mengidentifikasi pola dalam data dan membuat prediksi berdasarkan pola tersebut. Pendekatan ini sangat berbeda dari pemrograman tradisional di mana setiap aturan harus ditulis secara manual oleh programmer.
+
+Deep learning adalah teknik machine learning yang menggunakan jaringan saraf tiruan berlapis banyak untuk mempelajari representasi data yang kompleks. Jaringan saraf tiruan terinspirasi dari cara otak manusia bekerja, dengan neuron buatan yang saling terhubung dan melewatkan sinyal satu sama lain. Setiap lapisan dalam jaringan ini mempelajari fitur yang semakin abstrak dari data masukan.
+
+Neural network atau jaringan saraf tiruan terdiri dari lapisan input, lapisan tersembunyi, dan lapisan output. Lapisan input menerima data mentah seperti piksel gambar atau kata-kata dalam teks. Lapisan tersembunyi melakukan transformasi matematis pada data tersebut. Lapisan output menghasilkan prediksi akhir dari model. Proses pelatihan jaringan saraf melibatkan penyesuaian bobot koneksi antar neuron untuk meminimalkan kesalahan prediksi.
+
+Transformer adalah arsitektur jaringan saraf yang diperkenalkan oleh Google pada tahun 2017 melalui makalah berjudul Attention is All You Need. Arsitektur ini merevolusi pemrosesan bahasa alami dan kemudian diadaptasi untuk berbagai tugas lainnya. Mekanisme inti dari transformer adalah self-attention yang memungkinkan model untuk mempertimbangkan hubungan antara semua token dalam sebuah urutan secara bersamaan.
+
+Mekanisme attention memungkinkan model untuk fokus pada bagian-bagian tertentu dari input yang paling relevan untuk menghasilkan output. Dalam self-attention, setiap posisi dalam urutan dapat menghadiri semua posisi lainnya. Ini sangat berbeda dari model recurrent sebelumnya yang memproses data secara sekuensial dan memiliki kesulitan menangkap ketergantungan jarak jauh.
+
+GPT atau Generative Pre-trained Transformer adalah model bahasa besar yang dikembangkan oleh OpenAI. Model ini dilatih pada corpus teks yang sangat besar menggunakan teknik unsupervised learning. GPT menggunakan decoder-only transformer untuk memprediksi token berikutnya dalam sebuah urutan. Kemampuan generatif GPT membuatnya sangat berguna untuk berbagai tugas seperti penulisan teks, terjemahan, ringkasan, dan menjawab pertanyaan.
+
+Tokenisasi adalah proses mengubah teks menjadi unit-unit yang lebih kecil yang disebut token. Token dapat berupa kata, subkata, atau karakter tunggal tergantung pada metode tokenisasi yang digunakan. Tokenisasi yang baik sangat penting untuk performa model bahasa karena mempengaruhi ukuran kosakata dan representasi teks.
+
+Byte Pair Encoding atau BPE adalah algoritma tokenisasi yang paling umum digunakan dalam model bahasa modern. BPE dimulai dengan kosakata karakter dan secara iteratif menggabungkan pasangan karakter yang paling sering muncul bersama. Proses ini berlanjut hingga ukuran kosakata yang diinginkan tercapai. BPE menghasilkan keseimbangan yang baik antara kosakata yang besar dan representasi subkata yang efisien.
+
+SentencePiece adalah toolkit tokenisasi yang dikembangkan oleh Google yang mendukung berbagai algoritma termasuk BPE dan unigram language model. SentencePiece dapat dilatih langsung pada teks mentah tanpa perlu preprocessing khusus dan mendukung banyak bahasa. Library ini banyak digunakan dalam model-model besar seperti T5 dan XLNet.
+
+Word-level tokenization adalah pendekatan paling sederhana di mana setiap kata diperlakukan sebagai satu token. Kelemahan utama pendekatan ini adalah kosakata yang sangat besar dan ketidakmampuan menangani kata-kata yang belum pernah dilihat sebelumnya. Character-level tokenization di sisi lain menggunakan setiap karakter sebagai token yang menghasilkan kosakata sangat kecil tetapi urutan yang sangat panjang.
+
+Embedding adalah representasi vektor berdimensi rendah dari token atau entitas lainnya. Word embedding seperti Word2Vec dan GloVe mempelajari representasi kata-kata berdasarkan konteks kemunculannya dalam teks. Token embedding dalam transformer dipelajari bersama dengan parameter model lainnya selama pelatihan. Kualitas embedding sangat mempengaruhi kemampuan model dalam memahami hubungan semantik antar kata.
+
+Positional encoding adalah teknik yang digunakan dalam transformer untuk memberikan informasi tentang posisi token dalam urutan. Karena self-attention tidak memiliki konsep urutan secara inheren, positional encoding ditambahkan ke token embedding untuk memperkenalkan informasi posisi. Transformer asli menggunakan fungsi sinus dan kosinus untuk positional encoding sementara banyak model modern menggunakan positional embedding yang dipelajari.
+
+Training atau pelatihan model machine learning melibatkan proses optimisasi parameter model menggunakan data pelatihan. Algoritma optimisasi yang paling umum digunakan adalah gradient descent dan variasinya seperti Adam dan SGD. Selama pelatihan, model membuat prediksi, menghitung loss atau kesalahan, dan memperbarui parameternya untuk mengurangi loss tersebut. Proses ini diulang selama ribuan atau jutaan iterasi.
+
+Loss function atau fungsi kerugian mengukur seberapa jauh prediksi model dari nilai yang sebenarnya. Dalam model bahasa, cross-entropy loss sering digunakan untuk mengukur perbedaan antara distribusi probabilitas yang diprediksi dan distribusi sebenarnya. Minimisasi loss function selama pelatihan mengarah pada model yang lebih akurat dalam membuat prediksi.
+
+Backpropagation adalah algoritma yang digunakan untuk menghitung gradien loss function terhadap setiap parameter dalam jaringan saraf. Gradien ini kemudian digunakan oleh algoritma optimisasi untuk memperbarui parameter. Backpropagation bekerja dengan menelusuri kesalahan dari lapisan output kembali ke lapisan input menggunakan aturan chain dari kalkulus.
+
+Overfitting terjadi ketika model terlalu menyesuaikan diri dengan data pelatihan sehingga tidak dapat melakukan generalisasi dengan baik pada data baru. Ini seperti menghafal jawaban ujian tanpa memahami materi sebenarnya. Teknik regularisasi seperti dropout, weight decay, dan early stopping digunakan untuk mencegah overfitting.
+
+Underfitting terjadi ketika model terlalu sederhana untuk menangkap pola dalam data. Model yang underfit memiliki performa buruk baik pada data pelatihan maupun data pengujian. Solusinya biasanya dengan meningkatkan kapasitas model, menambah lapisan, atau melatih lebih lama.
+
+Transfer learning adalah teknik di mana model yang sudah dilatih pada satu tugas digunakan sebagai titik awal untuk tugas lain yang berbeda. Pendekatan ini sangat efektif karena pengetahuan yang dipelajari dari dataset besar dapat ditransfer ke tugas dengan dataset lebih kecil. Fine-tuning adalah bentuk transfer learning di mana seluruh atau sebagian model dilatih ulang pada dataset tugas target.
+
+BERT atau Bidirectional Encoder Representations from Transformers adalah model bahasa yang dikembangkan oleh Google. Berbeda dengan GPT yang hanya melihat ke kiri, BERT menggunakan encoder bidirectional yang memungkinkan model melihat konteks dari kedua arah. BERT dilatih menggunakan dua tugas yaitu masked language modeling dan next sentence prediction.
+
+Perplexity adalah metrik yang umum digunakan untuk mengevaluasi model bahasa. Perplexity mengukur seberapa baik model memprediksi sampel data. Nilai perplexity yang lebih rendah menunjukkan model yang lebih baik. Secara intuitif, perplexity adalah jumlah pilihan yang sama kemungkinannya yang harus dipilih model saat memprediksi token berikutnya.
+
+Data preprocessing adalah langkah penting dalam pipeline machine learning yang melibatkan pembersihan dan transformasi data mentah menjadi format yang dapat digunakan oleh model. Untuk data teks, ini mencakup penghapusan karakter khusus, normalisasi huruf kapital, penghapusan stopwords, dan tokenisasi. Kualitas preprocessing data sangat mempengaruhi performa akhir model.
+
+Hyperparameter adalah parameter yang ditetapkan sebelum pelatihan dan mengontrol proses pembelajaran model. Contoh hyperparameter dalam model transformer meliputi learning rate, batch size, jumlah lapisan, dimensi embedding, dan jumlah attention head. Pemilihan hyperparameter yang tepat sangat penting dan biasanya dilakukan melalui proses yang disebut hyperparameter tuning.
+
+Batch size mengacu pada jumlah sampel data yang diproses bersama dalam satu iterasi pelatihan. Batch size yang lebih besar biasanya menghasilkan estimasi gradien yang lebih stabil tetapi membutuhkan lebih banyak memori. Batch size yang lebih kecil dapat bertindak sebagai regularisasi alami dan memungkinkan pelatihan dengan memori terbatas.
+
+Learning rate adalah salah satu hyperparameter terpenting dalam pelatihan model deep learning. Learning rate yang terlalu besar dapat menyebabkan model gagal konvergen sementara learning rate yang terlalu kecil dapat membuat pelatihan sangat lambat. Teknik seperti learning rate scheduling dan warmup sering digunakan untuk mengelola learning rate selama pelatihan.
+
+Attention mechanism dalam transformer menggunakan konsep query, key, dan value. Query merepresentasikan apa yang sedang dicari, key merepresentasikan apa yang tersedia, dan value adalah informasi yang akan diambil. Skor attention dihitung dengan mengukur kemiripan antara query dan key, kemudian digunakan untuk mengambil nilai yang relevan.
+
+Multi-head attention adalah ekstensi dari self-attention yang menjalankan beberapa operasi attention secara paralel. Setiap head dapat fokus pada aspek berbeda dari data masukan. Output dari semua head digabungkan dan diproyeksikan untuk menghasilkan representasi akhir. Multi-head attention memungkinkan model menangkap berbagai jenis ketergantungan dalam data.
+
+Layer normalization adalah teknik normalisasi yang digunakan dalam transformer untuk menstabilkan pelatihan. Berbeda dengan batch normalization yang menormalisasi di seluruh batch, layer normalization menormalisasi di seluruh fitur untuk setiap sampel. Ini membuat layer normalization lebih cocok untuk model bahasa di mana panjang urutan bervariasi.
+
+Feed-forward network dalam transformer adalah jaringan sederhana dua lapisan yang diterapkan secara posisi-wise pada setiap token. Lapisan pertama biasanya memperluas dimensi dengan faktor empat menggunakan fungsi aktivasi seperti ReLU atau GELU. Lapisan kedua mengembalikan dimensi ke ukuran semula. Feed-forward network memungkinkan model untuk belajar transformasi non-linear yang kompleks.
+
+Residual connection atau skip connection adalah teknik yang memungkinkan informasi mengalir langsung dari lapisan sebelumnya tanpa transformasi. Dalam transformer, residual connection ditambahkan di sekitar setiap sub-lapisan termasuk attention dan feed-forward. Ini sangat membantu dalam melatih jaringan yang sangat dalam dengan mencegah masalah vanishing gradient.
+
+Generasi teks adalah kemampuan model untuk menghasilkan teks baru berdasarkan input yang diberikan. Model bahasa autoregresif seperti GPT menghasilkan teks satu token pada satu waktu dengan memprediksi token berikutnya berdasarkan token-token sebelumnya. Strategi decoding seperti greedy search, beam search, dan sampling mempengaruhi kualitas dan keberagaman teks yang dihasilkan.
+
+Temperature dalam generasi teks mengontrol keacakan output model. Temperature tinggi menghasilkan teks yang lebih beragam dan kreatif tetapi mungkin kurang koheren. Temperature rendah menghasilkan teks yang lebih deterministik dan fokus pada pilihan token dengan probabilitas tertinggi. Temperature satu sesuai dengan distribusi asli model.
+
+Top-k sampling adalah strategi decoding di mana pada setiap langkah hanya k token dengan probabilitas tertinggi yang dipertimbangkan. Token kemudian dipilih secara acak dari k token ini berdasarkan probabilitas mereka. Ini membantu mencegah pemilihan token yang sangat tidak mungkin sambil mempertahankan keberagaman output.
+
+Corpus dalam linguistik komputasional adalah kumpulan besar teks yang digunakan untuk melatih model bahasa. Kualitas dan keberagaman corpus sangat mempengaruhi kemampuan model yang dihasilkan. Model bahasa besar modern dilatih pada corpus yang terdiri dari ratusan miliar kata dari berbagai sumber termasuk buku, artikel ilmiah, dan konten web.
+
+Kecerdasan buatan generatif merujuk pada sistem AI yang dapat membuat konten baru termasuk teks, gambar, audio, dan video. Model bahasa besar adalah contoh utama dari AI generatif untuk teks. Kemajuan dalam AI generatif telah membuka banyak aplikasi baru dalam kreativitas, produktivitas, dan pemecahan masalah.
+
+Etika kecerdasan buatan adalah bidang yang mempertimbangkan implikasi moral dan sosial dari pengembangan dan penerapan AI. Isu-isu penting meliputi bias algoritma, privasi data, transparansi, akuntabilitas, dan dampak pada lapangan kerja. Pengembangan AI yang bertanggung jawab memerlukan pertimbangan cermat terhadap dampak teknologi ini pada masyarakat.
+
+Natural language processing atau pemrosesan bahasa alami adalah cabang AI yang berfokus pada interaksi antara komputer dan bahasa manusia. NLP mencakup berbagai tugas seperti klasifikasi teks, analisis sentimen, pengenalan entitas bernama, terjemahan mesin, dan pemahaman bahasa. Kemajuan dalam deep learning telah secara dramatis meningkatkan performa sistem NLP.
+
+Convolutional neural network atau CNN adalah jenis jaringan saraf yang sangat efektif untuk memproses data grid seperti gambar. CNN menggunakan operasi konvolusi untuk mengekstrak fitur lokal dari input. Lapisan pooling mengurangi dimensi spasial sambil mempertahankan informasi penting. CNN telah mencapai performa state-of-the-art dalam berbagai tugas computer vision.
+
+Recurrent neural network atau RNN adalah jenis jaringan saraf yang dirancang untuk memproses data sekuensial. RNN memiliki koneksi yang membentuk siklus yang memungkinkan informasi bertahan dari satu langkah waktu ke berikutnya. Namun, RNN klasik mengalami masalah vanishing gradient yang membuat mereka sulit belajar ketergantungan jangka panjang.
+
+Long short-term memory atau LSTM adalah varian RNN yang dirancang khusus untuk menangkap ketergantungan jangka panjang. LSTM menggunakan mekanisme gating yang mengontrol aliran informasi melalui jaringan. Gated Recurrent Unit atau GRU adalah varian lebih sederhana dari LSTM yang sering memberikan performa serupa dengan komputasi lebih efisien.
+
+Reinforcement learning adalah paradigma machine learning di mana agen belajar mengambil tindakan dalam lingkungan untuk memaksimalkan reward kumulatif. Agen belajar melalui trial and error tanpa pengawasan langsung. Reinforcement learning telah mencapai performa luar biasa dalam permainan kompleks dan mulai diterapkan pada berbagai masalah dunia nyata.
+
+Supervised learning adalah jenis machine learning di mana model dilatih pada data berlabel. Setiap contoh pelatihan terdiri dari input dan output yang diinginkan. Model belajar memetakan input ke output yang benar. Supervised learning digunakan untuk tugas-tugas seperti klasifikasi, regresi, dan deteksi objek.
+
+Unsupervised learning adalah jenis machine learning di mana model belajar dari data tanpa label. Tujuannya adalah menemukan pola atau struktur tersembunyi dalam data. Clustering, dimensionality reduction, dan generative modeling adalah contoh tugas unsupervised learning. Banyak model bahasa besar dilatih menggunakan objective unsupervised seperti prediksi token berikutnya.
